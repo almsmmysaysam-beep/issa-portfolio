@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيسى عصام | مصمم جرافيك محترف</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; transition: 0.5s; background-color: #050505; color: #ffffff; }
+        .neon-text { color: #a855f7; text-shadow: 0 0 15px rgba(168, 85, 247, 0.5); }
+        .glass { background: rgba(168, 85, 247, 0.04); backdrop-filter: blur(15px); border: 1px solid rgba(168, 85, 247, 0.1); }
+        .btn-glow { background: #a855f7; box-shadow: 0 0 20px rgba(168, 85, 247, 0.4); transition: 0.3s; }
+        .btn-glow:hover { transform: translateY(-3px); box-shadow: 0 0 35px rgba(168, 85, 247, 0.6); }
+        .service-card:hover { border-color: #a855f7; background: rgba(168, 85, 247, 0.08); transform: translateY(-5px); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 glass px-10 py-5 flex justify-between items-center">
+        <div class="text-3xl font-black neon-text">عيسى عصام</div>
+        <div class="hidden md:flex gap-8 font-bold">
+            <a href="#about" class="hover:text-purple-400">من أنا</a>
+            <a href="#services" class="hover:text-purple-400">خدماتي</a>
+            <a href="#order" class="hover:text-purple-400">اطلب الآن</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center justify-center text-center p-6 pt-24">
+        <div data-aos="zoom-in">
+            <h1 class="text-6xl md:text-8xl font-black mb-8 leading-tight">أصنع لك <span class="neon-text">هوية بصرية</span><br>تخليك مختلف</h1>
+            <p class="text-gray-400 text-xl max-w-2xl mx-auto mb-10 leading-relaxed">نحول رؤيتك إلى واقع بصري مبهر يجمع بين الفخامة والعصرية، لنساعد علامتك التجارية على التميز وزيادة التأثير.</p>
+            <a href="#order" class="btn-glow text-white px-12 py-5 rounded-2xl font-black text-xl inline-block">اكتشف خدماتي</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-left">
+                <h2 class="text-4xl font-black mb-8 neon-text underline decoration-purple-500 underline-offset-8">من أنا؟</h2>
+                <p class="text-gray-300 text-xl leading-relaxed mb-6">أنا عيسى عصام، مصمم جرافيك شغوف بابتكار الحلول البصرية. أؤمن أن التصميم ليس مجرد شكل، بل هو أداة قوية لبناء الثقة ونمو الأعمال.</p>
+                <div class="space-y-4">
+                    <div class="glass p-4 rounded-xl border-r-4 border-purple-600"><strong>🎯 رؤيتي:</strong> تقديم فن يترك بصمة عالمية.</div>
+                    <div class="glass p-4 rounded-xl border-r-4 border-purple-600"><strong>🚀 رسالتي:</strong> تحسين تجربة العملاء عبر تصاميم إبداعية.</div>
+                    <div class="glass p-4 rounded-xl border-r-4 border-purple-600"><strong>🏆 أهدافي:</strong> الريادة في مجال الهوية البصرية بالسعودية.</div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-6 text-center" data-aos="fade-up">
+                <div class="glass p-8 rounded-3xl"><div class="text-4xl font-black neon-text counter" data-target="150">0</div><div class="text-sm mt-2 text-gray-400">عميل سعيد</div></div>
+                <div class="glass p-8 rounded-3xl"><div class="text-4xl font-black neon-text counter" data-target="300">0</div><div class="text-sm mt-2 text-gray-400">مشروع منجز</div></div>
+                <div class="glass p-8 rounded-3xl"><div class="text-4xl font-black neon-text counter" data-target="3">0</div><div class="text-sm mt-2 text-gray-400">سنوات خبرة</div></div>
+                <div class="glass p-8 rounded-3xl"><div class="text-4xl font-black neon-text counter" data-target="100">0</div><div class="text-sm mt-2 text-gray-400">رضا تام %</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-6 max-w-7xl mx-auto text-center">
+        <h2 class="text-4xl font-black mb-16">الخدمات الاحترافية</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="glass p-10 rounded-3xl service-card transition duration-300" data-aos="fade-up"><i class="fas fa-layer-group text-4xl text-purple-500 mb-6"></i><h3 class="font-bold">هوية بصرية</h3></div>
+            <div class="glass p-10 rounded-3xl service-card transition duration-300" data-aos="fade-up" data-aos-delay="100"><i class="fas fa-pen-nib text-4xl text-purple-500 mb-6"></i><h3 class="font-bold">تصميم شعار</h3></div>
+            <div class="glass p-10 rounded-3xl service-card transition duration-300" data-aos="fade-up" data-aos-delay="200"><i class="fas fa-ad text-4xl text-purple-500 mb-6"></i><h3 class="font-bold">إعلانات تجارية</h3></div>
+            <div class="glass p-10 rounded-3xl service-card transition duration-300" data-aos="fade-up" data-aos-delay="300"><i class="fas fa-print text-4xl text-purple-500 mb-6"></i><h3 class="font-bold">تصميم طباعة</h3></div>
+        </div>
+    </section>
+
+    <section id="order" class="py-24 px-6 max-w-4xl mx-auto">
+        <div class="glass p-12 rounded-[3rem]" data-aos="zoom-in">
+            <h2 class="text-4xl font-black text-center mb-10">ابدأ مشروعك الآن</h2>
+            <form id="finalOrderForm" class="space-y-6">
+                <input type="text" id="custName" placeholder="الاسم الكامل" required class="w-full bg-black/20 border border-purple-500/30 p-5 rounded-2xl outline-none focus:border-purple-500">
+                <input type="tel" id="custPhone" placeholder="رقم الواتساب" required class="w-full bg-black/20 border border-purple-500/30 p-5 rounded-2xl outline-none focus:border-purple-500">
+                <select id="custService" class="w-full bg-black/20 border border-purple-500/30 p-5 rounded-2xl outline-none text-gray-400">
+                    <option value="">نوع التصميم المطلوب</option>
+                    <option>هوية بصرية كاملة</option><option>لوقو</option><option>سوشيال ميديا</option><option>طباعة</option>
+                </select>
+                <textarea id="custMsg" placeholder="ما هي فكرتك؟" rows="5" class="w-full bg-black/20 border border-purple-500/30 p-5 rounded-2xl outline-none focus:border-purple-500"></textarea>
+                <button type="button" onclick="sendWhatsApp()" class="w-full btn-glow text-white py-6 rounded-2xl font-black text-2xl">إرسال الطلب عبر واتساب</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center opacity-40 border-t border-purple-900/10">© 2026 جميع الحقوق محفوظة | المصمم عيسى عصام</footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        function sendWhatsApp() {
+            const n = document.getElementById('custName').value;
+            const p = document.getElementById('custPhone').value;
+            const s = document.getElementById('custService').value;
+            const m = document.getElementById('custMsg').value;
+            if(!n || !p) { alert("يا بطل، عبي بياناتك عشان أقدر أتواصل معك!"); return; }
+            const text = `*طلب جديد للمصمم عيسى عصام*%0A%0A*الاسم:* ${n}%0A*الجوال:* ${p}%0A*الخدمة:* ${s}%0A*التفاصيل:* ${m}`;
+            window.open(`https://wa.me/966536964766?text=${text}`, '_blank');
+        }
+        document.querySelectorAll('.counter').forEach(c => {
+            const update = () => {
+                const target = +c.getAttribute('data-target');
+                const count = +c.innerText;
+                if(count < target) { c.innerText = Math.ceil(count + (target/100)); setTimeout(update, 20); } else { c.innerText = target + '+'; }
+            }
+            new IntersectionObserver(entries => { if(entries[0].isIntersecting) update(); }).observe(c);
+        });
+    </script>
+</body>
+</html>
